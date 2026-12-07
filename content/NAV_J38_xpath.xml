@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<DocumentRules documentId="NAV_J38" xmlns="https://soap.api.nav.gov.hu/definitions/model/2.0/documentRules/1.1.0" version="2.30.0">
+<DocumentRules documentId="NAV_J38" xmlns="https://soap.api.nav.gov.hu/definitions/model/2.0/documentRules/1.1.0" version="2.32.0">
     <Form formId="NAV_J38">
         <Elem name="Field_0F0001C0033BA" type="FIELD">
             <Rules>
@@ -127,9 +127,9 @@
                     <RuleType>VALIDITY_RULE</RuleType>
                     <Severity>CRITICAL</Severity>
                 </Rule>
-                <Rule parentElemName="120110" ruleId="280">
-                    <Xpath>//Block_120109 ! (let $chainPos := position() return (let $checkResult := (not((boolean(FieldGroup_120110/Field_0E0001D003A/text()))) or ( (( ((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '1')))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'280','severity':'WARNING','errorCode':'280','fieldId':'Field_0E0001D003A','message':'NAT_BIZT_ENG.ENGTIP = "1" (Hibakód=280)'}))</Xpath>
-                    <RuleType>FIELDGROUP_VISIBILITY_VALIDITY_RULE</RuleType>
+                <Rule parentElemName="120110" ruleId="282">
+                    <Xpath>//Block_120109 ! (let $chainPos := position() return (let $checkResult := (not((boolean(FieldGroup_120110/Field_0E0001D003A/text()))) or ( (( ((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '1')))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'282','severity':'WARNING','errorCode':'M084','fieldId':'Field_0E0001D003A','message':'[Biztosíték levezetése/Adóraktár biztosítékának levezetése] Az Adóraktár biztosítának levezetése mezőcsoport csak akkor tölthető ki, ha a választott Tevékenység típusa Adóraktári engedélyes! (Hibakód=M084)'}))</Xpath>
+                    <RuleType>FIELDGROUP_ACTIVITY_VALIDITY_RULE</RuleType>
                     <Severity>WARNING</Severity>
                 </Rule>
             </Rules>
@@ -246,9 +246,9 @@
                     <RuleType>VALIDITY_RULE</RuleType>
                     <Severity>CRITICAL</Severity>
                 </Rule>
-                <Rule parentElemName="120110" ruleId="280">
-                    <Xpath>//Block_120109 ! (let $chainPos := position() return (let $checkResult := (not((boolean(FieldGroup_120110/Field_0E0001D50039A/text()))) or ( (( ((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '1')))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'280','severity':'WARNING','errorCode':'280','fieldId':'Field_0E0001D50039A','message':'NAT_BIZT_ENG.ENGTIP = "1" (Hibakód=280)'}))</Xpath>
-                    <RuleType>FIELDGROUP_VISIBILITY_VALIDITY_RULE</RuleType>
+                <Rule parentElemName="120110" ruleId="282">
+                    <Xpath>//Block_120109 ! (let $chainPos := position() return (let $checkResult := (not((boolean(FieldGroup_120110/Field_0E0001D50039A/text()))) or ( (( ((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '1')))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'282','severity':'WARNING','errorCode':'M084','fieldId':'Field_0E0001D50039A','message':'[Biztosíték levezetése/Adóraktár biztosítékának levezetése] Az Adóraktár biztosítának levezetése mezőcsoport csak akkor tölthető ki, ha a választott Tevékenység típusa Adóraktári engedélyes! (Hibakód=M084)'}))</Xpath>
+                    <RuleType>FIELDGROUP_ACTIVITY_VALIDITY_RULE</RuleType>
                     <Severity>WARNING</Severity>
                 </Rule>
             </Rules>
@@ -407,11 +407,6 @@
                     <RuleType>VALIDITY_RULE</RuleType>
                     <Severity>CRITICAL</Severity>
                 </Rule>
-                <Rule ruleId="270">
-                    <Xpath>let $maxPageNum_Folap := xs:integer(ceiling(max((count(//Block_120001/FieldGroup_120002),count(//Block_120001/FieldGroup_120042),count(//Block_120001/FieldGroup_120043),count(//Block_120047/FieldGroup_120046))))) return ( for $idx in 1 to 1 return (let $checkResult := ( (not(( (( ((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) = 'M')) and ( (number((if(empty(//Block_120001/FieldGroup_120042/Field_0A0001E017A) or string(//Block_120001/FieldGroup_120042/Field_0A0001E017A) = '') then 0 else (number(xs:decimal(//Block_120001/FieldGroup_120042/Field_0A0001E017A/text()))))) = number(0))))))) or ( ((if(empty(count(((if(empty(map:get($technicals, concat(position(), '_Field_45358'))) or string(map:get($technicals, concat(position(), '_Field_45358'))) = '') then () else map:get($technicals, concat(position(), '_Field_45358'))), (if(empty(map:get($technicals, concat(((ceiling(count(preceding-sibling::Chain_elem)) ) + 1), '_Field_45356'))) or string(map:get($technicals, concat(((ceiling(count(preceding-sibling::Chain_elem)) ) + 1), '_Field_45356'))) = '') then () else map:get($technicals, concat(((ceiling(count(preceding-sibling::Chain_elem)) ) + 1), '_Field_45356'))) , (if(empty(map:get($technicals, concat(position(), '_Field_45357'))) or string(map:get($technicals, concat(position(), '_Field_45357'))) = '') then () else map:get($technicals, concat(position(), '_Field_45357'))) )))) then 0 else number(count(((if(empty(map:get($technicals, concat(position(), '_Field_45358'))) or string(map:get($technicals, concat(position(), '_Field_45358'))) = '') then () else map:get($technicals, concat(position(), '_Field_45358'))), (if(empty(map:get($technicals, concat(((ceiling(count(preceding-sibling::Chain_elem)) ) + 1), '_Field_45356'))) or string(map:get($technicals, concat(((ceiling(count(preceding-sibling::Chain_elem)) ) + 1), '_Field_45356'))) = '') then () else map:get($technicals, concat(((ceiling(count(preceding-sibling::Chain_elem)) ) + 1), '_Field_45356'))) , (if(empty(map:get($technicals, concat(position(), '_Field_45357'))) or string(map:get($technicals, concat(position(), '_Field_45357'))) = '') then () else map:get($technicals, concat(position(), '_Field_45357'))) )))) &gt; (if(empty(0)) then 0 else number(0)))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'270','severity':'CRITICAL','errorCode':'M014','fieldId':'Field_form','message':'[Azonosító adatok/Összegző adatok] A kitöltött kérelem alapján a jövedéki biztosíték összege nulla!  (Hibakód=M014)'}))</Xpath>
-                    <RuleType>VALIDITY_RULE</RuleType>
-                    <Severity>CRITICAL</Severity>
-                </Rule>
                 <Rule ruleId="163">
                     <Xpath>let $maxPageNum_Folap := xs:integer(ceiling(max((count(//Block_120001/FieldGroup_120002),count(//Block_120001/FieldGroup_120042),count(//Block_120001/FieldGroup_120043),count(//Block_120047/FieldGroup_120046))))) return ( for $idx in 1 to 1 return (let $checkResult := ( (not(( ((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) = 'U')))) or ( (( ((boolean((if(empty(map:get($technicals, concat(position(), '_Field_45358'))) or string(map:get($technicals, concat(position(), '_Field_45358'))) = '') then '' else map:get($technicals, concat(position(), '_Field_45358'))))) or (boolean((if(empty(map:get($technicals, concat(((ceiling(count(preceding-sibling::Chain_elem)) ) + 1), '_Field_45356'))) or string(map:get($technicals, concat(((ceiling(count(preceding-sibling::Chain_elem)) ) + 1), '_Field_45356'))) = '') then '' else map:get($technicals, concat(((ceiling(count(preceding-sibling::Chain_elem)) ) + 1), '_Field_45356'))))))) or (boolean((if(empty(map:get($technicals, concat(position(), '_Field_45357'))) or string(map:get($technicals, concat(position(), '_Field_45357'))) = '') then '' else map:get($technicals, concat(position(), '_Field_45357'))))))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'163','severity':'CRITICAL','errorCode':'M015','fieldId':'Field_form','message':' [Azonosító adatok/Adózó adatai] Új kérelem jellegnél a felajánlott biztosíték adatok ki kell tölteni!  (Hibakód=M015)'}))</Xpath>
                     <RuleType>VALIDITY_RULE</RuleType>
@@ -477,11 +472,6 @@
                     <RuleType>VALIDITY_RULE</RuleType>
                     <Severity>CRITICAL</Severity>
                 </Rule>
-                <Rule ruleId="248">
-                    <Xpath>let $maxPageNum_05 := xs:integer(ceiling(max((count(//Block_120109/FieldGroup_120117),count(//Block_120109/FieldGroup_120132),count(//Block_120109/FieldGroup_120124))))) return ( for $idx in 1 to 1 return (let $checkResult := ( (not(( ((if(empty(//Block_120109/FieldGroup_120110/Field_0E0001D50041A/text())) then 0 else number(number(xs:decimal(//Block_120109/FieldGroup_120110/Field_0E0001D50041A/text())))) &gt;= (if(empty(1000000000)) then 0 else number(number(1000000000))))))) or (boolean(xs:boolean(//Block_120109/FieldGroup_120110/Field_0E0001D002A/text()))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'248','severity':'CRITICAL','errorCode':'M053','fieldId':'Field_form','message':'[Biztosíték levezetése/Adóraktár biztosítékának levezetése] A nyújtandó jövedéki biztosíték összege elérte az 1 mrd forintot. Ha igénybe kívánja venni a szállításra vonatkozó kedvezményt, akkor be kell jelölni a "Jövedéki biztosíték a Jöt. 21. § (6) bekezdés b) pontja szerint" elnevezésű mezőt!  (Hibakód=M053)'}))</Xpath>
-                    <RuleType>VALIDITY_RULE</RuleType>
-                    <Severity>CRITICAL</Severity>
-                </Rule>
                 <Rule ruleId="250">
                     <Xpath>let $maxPageNum_05 := xs:integer(ceiling(max((count(//Block_120109/FieldGroup_120117),count(//Block_120109/FieldGroup_120132),count(//Block_120109/FieldGroup_120124))))) return ( for $idx in 1 to 1 return (let $checkResult := ( (not((not(empty(xs:decimal(//Block_120109/FieldGroup_120110/Field_0E0001D50040A/text())))))) or ( not((not(empty(xs:decimal(//Block_120109/FieldGroup_120110/Field_0E0001D542A/text())))))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'250','severity':'CRITICAL','errorCode':'M054','fieldId':'Field_form','message':'[Biztosíték levezetése/Adóraktár biztosítékának levezetése] Alkalmazott kedvezmény a Jöt. 21. § (2) bekezdés a)  és b) pont szerint mezőket együtt nem lehet kitölteni!  (Hibakód=M054)'}))</Xpath>
                     <RuleType>VALIDITY_RULE</RuleType>
@@ -507,13 +497,23 @@
                     <RuleType>VALIDITY_RULE</RuleType>
                     <Severity>CRITICAL</Severity>
                 </Rule>
+                <Rule ruleId="270">
+                    <Xpath>let $maxPageNum_Folap := xs:integer(ceiling(max((count(//Block_120001/FieldGroup_120002),count(//Block_120001/FieldGroup_120042),count(//Block_120001/FieldGroup_120043),count(//Block_120047/FieldGroup_120046))))) return ( for $idx in 1 to 1 return (let $checkResult := ( (not(( (( ((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) = 'M')) and ( (number((if(empty(//Block_120001/FieldGroup_120042/Field_0A0001E017A) or string(//Block_120001/FieldGroup_120042/Field_0A0001E017A) = '') then 0 else (number(xs:decimal(//Block_120001/FieldGroup_120042/Field_0A0001E017A/text()))))) = number(0))))))) or ( ((if(empty(count(((if(empty(map:get($technicals, concat(position(), '_Field_45358'))) or string(map:get($technicals, concat(position(), '_Field_45358'))) = '') then () else map:get($technicals, concat(position(), '_Field_45358'))), (if(empty(map:get($technicals, concat(((ceiling(count(preceding-sibling::Chain_elem)) ) + 1), '_Field_45356'))) or string(map:get($technicals, concat(((ceiling(count(preceding-sibling::Chain_elem)) ) + 1), '_Field_45356'))) = '') then () else map:get($technicals, concat(((ceiling(count(preceding-sibling::Chain_elem)) ) + 1), '_Field_45356'))) , (if(empty(map:get($technicals, concat(position(), '_Field_45357'))) or string(map:get($technicals, concat(position(), '_Field_45357'))) = '') then () else map:get($technicals, concat(position(), '_Field_45357'))) )))) then 0 else number(count(((if(empty(map:get($technicals, concat(position(), '_Field_45358'))) or string(map:get($technicals, concat(position(), '_Field_45358'))) = '') then () else map:get($technicals, concat(position(), '_Field_45358'))), (if(empty(map:get($technicals, concat(((ceiling(count(preceding-sibling::Chain_elem)) ) + 1), '_Field_45356'))) or string(map:get($technicals, concat(((ceiling(count(preceding-sibling::Chain_elem)) ) + 1), '_Field_45356'))) = '') then () else map:get($technicals, concat(((ceiling(count(preceding-sibling::Chain_elem)) ) + 1), '_Field_45356'))) , (if(empty(map:get($technicals, concat(position(), '_Field_45357'))) or string(map:get($technicals, concat(position(), '_Field_45357'))) = '') then () else map:get($technicals, concat(position(), '_Field_45357'))) )))) &gt; (if(empty(0)) then 0 else number(0)))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'270','severity':'WARNING','errorCode':'M014','fieldId':'Field_form','message':'[Azonosító adatok/Összegző adatok] A kitöltött kérelem alapján a jövedéki biztosíték összege nulla!  (Hibakód=M014)'}))</Xpath>
+                    <RuleType>VALIDITY_RULE</RuleType>
+                    <Severity>WARNING</Severity>
+                </Rule>
+                <Rule ruleId="248">
+                    <Xpath>let $maxPageNum_05 := xs:integer(ceiling(max((count(//Block_120109/FieldGroup_120117),count(//Block_120109/FieldGroup_120132),count(//Block_120109/FieldGroup_120124))))) return ( for $idx in 1 to 1 return (let $checkResult := ( (not(( ((if(empty(//Block_120109/FieldGroup_120110/Field_0E0001D50041A/text())) then 0 else number(number(xs:decimal(//Block_120109/FieldGroup_120110/Field_0E0001D50041A/text())))) &gt;= (if(empty(1000000000)) then 0 else number(number(1000000000))))))) or (boolean(xs:boolean(//Block_120109/FieldGroup_120110/Field_0E0001D002A/text()))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'248','severity':'WARNING','errorCode':'M053','fieldId':'Field_form','message':'[Biztosíték levezetése/Adóraktár biztosítékának levezetése] A nyújtandó jövedéki biztosíték összege elérte az 1 mrd forintot. Ha igénybe kívánja venni a szállításra vonatkozó kedvezményt, akkor be kell jelölni a "Jövedéki biztosíték a Jöt. 21. § (6) bekezdés b) pontja szerint" elnevezésű mezőt!  (Hibakód=M053)'}))</Xpath>
+                    <RuleType>VALIDITY_RULE</RuleType>
+                    <Severity>WARNING</Severity>
+                </Rule>
             </Rules>
         </Elem>
         <Elem name="Field_45359" type="FIELD">
             <Rules>
-                <Rule parentElemName="120110" ruleId="280">
-                    <Xpath> (let $chainPos := position() return (let $checkResult := (not((boolean(map:get($technicals, concat(1, '_Field_45359'))))) or ( (( ((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '1')))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'280','severity':'WARNING','errorCode':'280','fieldId':'Field_45359','message':'NAT_BIZT_ENG.ENGTIP = "1" (Hibakód=280)'}))</Xpath>
-                    <RuleType>FIELDGROUP_VISIBILITY_VALIDITY_RULE</RuleType>
+                <Rule parentElemName="120110" ruleId="282">
+                    <Xpath> (let $chainPos := position() return (let $checkResult := (not((boolean(map:get($technicals, concat(1, '_Field_45359'))))) or ( (( ((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '1')))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'282','severity':'WARNING','errorCode':'M084','fieldId':'Field_45359','message':'[Biztosíték levezetése/Adóraktár biztosítékának levezetése] Az Adóraktár biztosítának levezetése mezőcsoport csak akkor tölthető ki, ha a választott Tevékenység típusa Adóraktári engedélyes! (Hibakód=M084)'}))</Xpath>
+                    <RuleType>FIELDGROUP_ACTIVITY_VALIDITY_RULE</RuleType>
                     <Severity>WARNING</Severity>
                 </Rule>
                 <Rule ruleId="164">
@@ -525,9 +525,9 @@
         </Elem>
         <Elem name="Field_45387" type="FIELD">
             <Rules>
-                <Rule parentElemName="120110" ruleId="280">
-                    <Xpath> (let $chainPos := position() return (let $checkResult := (not((boolean(map:get($technicals, concat(1, '_Field_45387'))))) or ( (( ((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '1')))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'280','severity':'WARNING','errorCode':'280','fieldId':'Field_45387','message':'NAT_BIZT_ENG.ENGTIP = "1" (Hibakód=280)'}))</Xpath>
-                    <RuleType>FIELDGROUP_VISIBILITY_VALIDITY_RULE</RuleType>
+                <Rule parentElemName="120110" ruleId="282">
+                    <Xpath> (let $chainPos := position() return (let $checkResult := (not((boolean(map:get($technicals, concat(1, '_Field_45387'))))) or ( (( ((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '1')))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'282','severity':'WARNING','errorCode':'M084','fieldId':'Field_45387','message':'[Biztosíték levezetése/Adóraktár biztosítékának levezetése] Az Adóraktár biztosítának levezetése mezőcsoport csak akkor tölthető ki, ha a választott Tevékenység típusa Adóraktári engedélyes! (Hibakód=M084)'}))</Xpath>
+                    <RuleType>FIELDGROUP_ACTIVITY_VALIDITY_RULE</RuleType>
                     <Severity>WARNING</Severity>
                 </Rule>
                 <Rule ruleId="233">
@@ -539,27 +539,27 @@
         </Elem>
         <Elem name="Field_0E0001D50040A" type="FIELD">
             <Rules>
-                <Rule parentElemName="120110" ruleId="280">
-                    <Xpath>//Block_120109 ! (let $chainPos := position() return (let $checkResult := (not((not(empty(FieldGroup_120110/Field_0E0001D50040A/text())))) or ( (( ((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '1')))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'280','severity':'WARNING','errorCode':'280','fieldId':'Field_0E0001D50040A','message':'NAT_BIZT_ENG.ENGTIP = "1" (Hibakód=280)'}))</Xpath>
-                    <RuleType>FIELDGROUP_VISIBILITY_VALIDITY_RULE</RuleType>
+                <Rule parentElemName="120110" ruleId="282">
+                    <Xpath>//Block_120109 ! (let $chainPos := position() return (let $checkResult := (not((not(empty(FieldGroup_120110/Field_0E0001D50040A/text())))) or ( (( ((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '1')))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'282','severity':'WARNING','errorCode':'M084','fieldId':'Field_0E0001D50040A','message':'[Biztosíték levezetése/Adóraktár biztosítékának levezetése] Az Adóraktár biztosítának levezetése mezőcsoport csak akkor tölthető ki, ha a választott Tevékenység típusa Adóraktári engedélyes! (Hibakód=M084)'}))</Xpath>
+                    <RuleType>FIELDGROUP_ACTIVITY_VALIDITY_RULE</RuleType>
                     <Severity>WARNING</Severity>
                 </Rule>
             </Rules>
         </Elem>
         <Elem name="Field_0E0001D542A" type="FIELD">
             <Rules>
-                <Rule parentElemName="120110" ruleId="280">
-                    <Xpath>//Block_120109 ! (let $chainPos := position() return (let $checkResult := (not((not(empty(FieldGroup_120110/Field_0E0001D542A/text())))) or ( (( ((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '1')))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'280','severity':'WARNING','errorCode':'280','fieldId':'Field_0E0001D542A','message':'NAT_BIZT_ENG.ENGTIP = "1" (Hibakód=280)'}))</Xpath>
-                    <RuleType>FIELDGROUP_VISIBILITY_VALIDITY_RULE</RuleType>
+                <Rule parentElemName="120110" ruleId="282">
+                    <Xpath>//Block_120109 ! (let $chainPos := position() return (let $checkResult := (not((not(empty(FieldGroup_120110/Field_0E0001D542A/text())))) or ( (( ((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '1')))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'282','severity':'WARNING','errorCode':'M084','fieldId':'Field_0E0001D542A','message':'[Biztosíték levezetése/Adóraktár biztosítékának levezetése] Az Adóraktár biztosítának levezetése mezőcsoport csak akkor tölthető ki, ha a választott Tevékenység típusa Adóraktári engedélyes! (Hibakód=M084)'}))</Xpath>
+                    <RuleType>FIELDGROUP_ACTIVITY_VALIDITY_RULE</RuleType>
                     <Severity>WARNING</Severity>
                 </Rule>
             </Rules>
         </Elem>
         <Elem name="Field_0E0001D50041A" type="FIELD">
             <Rules>
-                <Rule parentElemName="120110" ruleId="280">
-                    <Xpath>//Block_120109 ! (let $chainPos := position() return (let $checkResult := (not((boolean(FieldGroup_120110/Field_0E0001D50041A/text()))) or ( (( ((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '1')))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'280','severity':'WARNING','errorCode':'280','fieldId':'Field_0E0001D50041A','message':'NAT_BIZT_ENG.ENGTIP = "1" (Hibakód=280)'}))</Xpath>
-                    <RuleType>FIELDGROUP_VISIBILITY_VALIDITY_RULE</RuleType>
+                <Rule parentElemName="120110" ruleId="282">
+                    <Xpath>//Block_120109 ! (let $chainPos := position() return (let $checkResult := (not((boolean(FieldGroup_120110/Field_0E0001D50041A/text()))) or ( (( ((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '1')))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'282','severity':'WARNING','errorCode':'M084','fieldId':'Field_0E0001D50041A','message':'[Biztosíték levezetése/Adóraktár biztosítékának levezetése] Az Adóraktár biztosítának levezetése mezőcsoport csak akkor tölthető ki, ha a választott Tevékenység típusa Adóraktári engedélyes! (Hibakód=M084)'}))</Xpath>
+                    <RuleType>FIELDGROUP_ACTIVITY_VALIDITY_RULE</RuleType>
                     <Severity>WARNING</Severity>
                 </Rule>
                 <Rule ruleId="V249">
@@ -576,9 +576,9 @@
         </Elem>
         <Elem name="Field_45389" type="FIELD">
             <Rules>
-                <Rule parentElemName="120110" ruleId="280">
-                    <Xpath> (let $chainPos := position() return (let $checkResult := (not((boolean(map:get($technicals, concat(1, '_Field_45389'))))) or ( (( ((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '1')))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'280','severity':'WARNING','errorCode':'280','fieldId':'Field_45389','message':'NAT_BIZT_ENG.ENGTIP = "1" (Hibakód=280)'}))</Xpath>
-                    <RuleType>FIELDGROUP_VISIBILITY_VALIDITY_RULE</RuleType>
+                <Rule parentElemName="120110" ruleId="282">
+                    <Xpath> (let $chainPos := position() return (let $checkResult := (not((boolean(map:get($technicals, concat(1, '_Field_45389'))))) or ( (( ((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '1')))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'282','severity':'WARNING','errorCode':'M084','fieldId':'Field_45389','message':'[Biztosíték levezetése/Adóraktár biztosítékának levezetése] Az Adóraktár biztosítának levezetése mezőcsoport csak akkor tölthető ki, ha a választott Tevékenység típusa Adóraktári engedélyes! (Hibakód=M084)'}))</Xpath>
+                    <RuleType>FIELDGROUP_ACTIVITY_VALIDITY_RULE</RuleType>
                     <Severity>WARNING</Severity>
                 </Rule>
                 <Rule ruleId="235">
@@ -590,9 +590,9 @@
         </Elem>
         <Elem name="Field_45388" type="FIELD">
             <Rules>
-                <Rule parentElemName="120110" ruleId="280">
-                    <Xpath> (let $chainPos := position() return (let $checkResult := (not((boolean(map:get($technicals, concat(1, '_Field_45388'))))) or ( (( ((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '1')))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'280','severity':'WARNING','errorCode':'280','fieldId':'Field_45388','message':'NAT_BIZT_ENG.ENGTIP = "1" (Hibakód=280)'}))</Xpath>
-                    <RuleType>FIELDGROUP_VISIBILITY_VALIDITY_RULE</RuleType>
+                <Rule parentElemName="120110" ruleId="282">
+                    <Xpath> (let $chainPos := position() return (let $checkResult := (not((boolean(map:get($technicals, concat(1, '_Field_45388'))))) or ( (( ((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '1')))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'282','severity':'WARNING','errorCode':'M084','fieldId':'Field_45388','message':'[Biztosíték levezetése/Adóraktár biztosítékának levezetése] Az Adóraktár biztosítának levezetése mezőcsoport csak akkor tölthető ki, ha a választott Tevékenység típusa Adóraktári engedélyes! (Hibakód=M084)'}))</Xpath>
+                    <RuleType>FIELDGROUP_ACTIVITY_VALIDITY_RULE</RuleType>
                     <Severity>WARNING</Severity>
                 </Rule>
                 <Rule ruleId="234">
@@ -604,27 +604,27 @@
         </Elem>
         <Elem name="Field_0E0001D001A" type="FIELD">
             <Rules>
-                <Rule parentElemName="120110" ruleId="280">
-                    <Xpath>//Block_120109 ! (let $chainPos := position() return (let $checkResult := (not((boolean(FieldGroup_120110/Field_0E0001D001A/text()))) or ( (( ((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '1')))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'280','severity':'WARNING','errorCode':'280','fieldId':'Field_0E0001D001A','message':'NAT_BIZT_ENG.ENGTIP = "1" (Hibakód=280)'}))</Xpath>
-                    <RuleType>FIELDGROUP_VISIBILITY_VALIDITY_RULE</RuleType>
+                <Rule parentElemName="120110" ruleId="282">
+                    <Xpath>//Block_120109 ! (let $chainPos := position() return (let $checkResult := (not((boolean(FieldGroup_120110/Field_0E0001D001A/text()))) or ( (( ((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '1')))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'282','severity':'WARNING','errorCode':'M084','fieldId':'Field_0E0001D001A','message':'[Biztosíték levezetése/Adóraktár biztosítékának levezetése] Az Adóraktár biztosítának levezetése mezőcsoport csak akkor tölthető ki, ha a választott Tevékenység típusa Adóraktári engedélyes! (Hibakód=M084)'}))</Xpath>
+                    <RuleType>FIELDGROUP_ACTIVITY_VALIDITY_RULE</RuleType>
                     <Severity>WARNING</Severity>
                 </Rule>
             </Rules>
         </Elem>
         <Elem name="Field_0E0001D002A" type="FIELD">
             <Rules>
-                <Rule parentElemName="120110" ruleId="280">
-                    <Xpath>//Block_120109 ! (let $chainPos := position() return (let $checkResult := (not((boolean(FieldGroup_120110/Field_0E0001D002A/text()))) or ( (( ((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '1')))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'280','severity':'WARNING','errorCode':'280','fieldId':'Field_0E0001D002A','message':'NAT_BIZT_ENG.ENGTIP = "1" (Hibakód=280)'}))</Xpath>
-                    <RuleType>FIELDGROUP_VISIBILITY_VALIDITY_RULE</RuleType>
+                <Rule parentElemName="120110" ruleId="282">
+                    <Xpath>//Block_120109 ! (let $chainPos := position() return (let $checkResult := (not((boolean(FieldGroup_120110/Field_0E0001D002A/text()))) or ( (( ((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '1')))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'282','severity':'WARNING','errorCode':'M084','fieldId':'Field_0E0001D002A','message':'[Biztosíték levezetése/Adóraktár biztosítékának levezetése] Az Adóraktár biztosítának levezetése mezőcsoport csak akkor tölthető ki, ha a választott Tevékenység típusa Adóraktári engedélyes! (Hibakód=M084)'}))</Xpath>
+                    <RuleType>FIELDGROUP_ACTIVITY_VALIDITY_RULE</RuleType>
                     <Severity>WARNING</Severity>
                 </Rule>
             </Rules>
         </Elem>
         <Elem name="Field_0E0001D004A" type="FIELD">
             <Rules>
-                <Rule parentElemName="120110" ruleId="280">
-                    <Xpath>//Block_120109 ! (let $chainPos := position() return (let $checkResult := (not((boolean(FieldGroup_120110/Field_0E0001D004A/text()))) or ( (( ((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '1')))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'280','severity':'WARNING','errorCode':'280','fieldId':'Field_0E0001D004A','message':'NAT_BIZT_ENG.ENGTIP = "1" (Hibakód=280)'}))</Xpath>
-                    <RuleType>FIELDGROUP_VISIBILITY_VALIDITY_RULE</RuleType>
+                <Rule parentElemName="120110" ruleId="282">
+                    <Xpath>//Block_120109 ! (let $chainPos := position() return (let $checkResult := (not((boolean(FieldGroup_120110/Field_0E0001D004A/text()))) or ( (( ((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '1')))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'282','severity':'WARNING','errorCode':'M084','fieldId':'Field_0E0001D004A','message':'[Biztosíték levezetése/Adóraktár biztosítékának levezetése] Az Adóraktár biztosítának levezetése mezőcsoport csak akkor tölthető ki, ha a választott Tevékenység típusa Adóraktári engedélyes! (Hibakód=M084)'}))</Xpath>
+                    <RuleType>FIELDGROUP_ACTIVITY_VALIDITY_RULE</RuleType>
                     <Severity>WARNING</Severity>
                 </Rule>
                 <Rule ruleId="V244">
@@ -641,9 +641,9 @@
         </Elem>
         <Elem name="Field_0E0001D005A" type="FIELD">
             <Rules>
-                <Rule parentElemName="120110" ruleId="280">
-                    <Xpath>//Block_120109 ! (let $chainPos := position() return (let $checkResult := (not((boolean(FieldGroup_120110/Field_0E0001D005A/text()))) or ( (( ((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '1')))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'280','severity':'WARNING','errorCode':'280','fieldId':'Field_0E0001D005A','message':'NAT_BIZT_ENG.ENGTIP = "1" (Hibakód=280)'}))</Xpath>
-                    <RuleType>FIELDGROUP_VISIBILITY_VALIDITY_RULE</RuleType>
+                <Rule parentElemName="120110" ruleId="282">
+                    <Xpath>//Block_120109 ! (let $chainPos := position() return (let $checkResult := (not((boolean(FieldGroup_120110/Field_0E0001D005A/text()))) or ( (( ((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001E001A/text()) = '1')))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'282','severity':'WARNING','errorCode':'M084','fieldId':'Field_0E0001D005A','message':'[Biztosíték levezetése/Adóraktár biztosítékának levezetése] Az Adóraktár biztosítának levezetése mezőcsoport csak akkor tölthető ki, ha a választott Tevékenység típusa Adóraktári engedélyes! (Hibakód=M084)'}))</Xpath>
+                    <RuleType>FIELDGROUP_ACTIVITY_VALIDITY_RULE</RuleType>
                     <Severity>WARNING</Severity>
                 </Rule>
                 <Rule ruleId="V237">

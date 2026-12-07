@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel csempeMod="MENU" id="NAV_J38" info="Kérelem a jövedéki biztosíték befogadására/csökkentésére" mainDocumentId="NAV_J38" major="2" minor="30" mukodesiMod="NORMAL" name="NAV_J38" templateType="single" tipus="KERELEM" webDefaultLength="4" webInfo="Kérelem a jövedéki biztosíték befogadására/csökkentésére" webName="NAV_J38" webOnell="false">
+<WebUIModel csempeMod="MENU" id="NAV_J38" info="Kérelem a jövedéki biztosíték befogadására/csökkentésére" mainDocumentId="NAV_J38" major="2" minor="32" mukodesiMod="NORMAL" name="NAV_J38" templateType="single" tipus="KERELEM" webDefaultLength="4" webInfo="Kérelem a jövedéki biztosíték befogadására/csökkentésére" webName="NAV_J38" webOnell="false">
     <Form id="NAV_J38" name="NAV_J38" webDefaultLength="4" webInfo="Kérelem a jövedéki biztosíték befogadására/csökkentésére" webName="NAV_J38">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
@@ -6717,12 +6717,13 @@
             </TileMenus>
         </Menu>
         <Message id="1" msgLevel="warning">
-            <CalcId>278</CalcId>
-            <Msg>Csak azonosítás nélküli belépés esetén tölthető! (Hibakód=&lt;278&gt;)</Msg>
+            <CalcId>282</CalcId>
+            <CalcId>180</CalcId>
+            <Msg>[Biztosíték levezetése/Adóraktár biztosítékának levezetése] Az Adóraktár biztosítának levezetése mezőcsoport csak akkor tölthető ki, ha a választott Tevékenység típusa Adóraktári engedélyes! (Hibakód=&lt;M084&gt;)</Msg>
         </Message>
         <Message id="2" msgLevel="warning">
-            <CalcId>280</CalcId>
-            <Msg>NAT_BIZT_ENG.ENGTIP = "1" (Hibakód=&lt;280/&gt;)</Msg>
+            <CalcId>278</CalcId>
+            <Msg>Csak azonosítás nélküli belépés esetén tölthető! (Hibakód=&lt;278&gt;)</Msg>
         </Message>
         <Message id="3" msgLevel="fatalerror">
             <CalcId>147</CalcId>
@@ -6741,92 +6742,92 @@
             <Msg>[Azonosító adatok/Adózó adatai] Új kérelem jellegnél a felajánlott biztosíték adatok ki kell tölteni!  (Hibakód=&lt;M013&gt;)</Msg>
         </Message>
         <Message id="7" msgLevel="fatalerror">
-            <CalcId>270</CalcId>
-            <Msg>[Azonosító adatok/Összegző adatok] A kitöltött kérelem alapján a jövedéki biztosíték összege nulla!  (Hibakód=&lt;M014&gt;)</Msg>
-        </Message>
-        <Message id="8" msgLevel="fatalerror">
             <CalcId>163</CalcId>
             <Msg>[Azonosító adatok/Adózó adatai] Új kérelem jellegnél a felajánlott biztosíték adatok ki kell tölteni!  (Hibakód=&lt;M015&gt;)</Msg>
         </Message>
-        <Message id="9" msgLevel="fatalerror">
+        <Message id="8" msgLevel="fatalerror">
             <CalcId>165</CalcId>
             <Msg>[Biztosíték levezetése/ Jövedéki engedélyes biztosítékának levezetése] Új kérelem jellegnél kötelező kitölteni valamelyik jövedéki engedélyes tevékenységet!   (Hibakód=&lt;M076&gt;)</Msg>
         </Message>
-        <Message id="10" msgLevel="fatalerror">
+        <Message id="9" msgLevel="fatalerror">
             <CalcId>168</CalcId>
             <Msg>[Biztosíték levezetése] A főlapon kiválasztott tevékenység típusra vonatkozó adatokat kell csak megadni!  (Hibakód=&lt;M077&gt;)</Msg>
         </Message>
-        <Message id="11" msgLevel="fatalerror">
+        <Message id="10" msgLevel="fatalerror">
             <CalcId>169</CalcId>
             <Msg>[Biztosíték levezetése/ Jövedéki engedélyes biztosítékának levezetése] Ezeket a jövedéki tevékenységeket együtt nem lehet kiválasztani!  (Hibakód=&lt;M078&gt;)</Msg>
         </Message>
-        <Message id="12" msgLevel="fatalerror">
+        <Message id="11" msgLevel="fatalerror">
             <CalcId>171</CalcId>
             <Msg>[Biztosíték levezetése] A bejegyzett feladó tevékenység típusra vonatkozó adatokat kell csak megadni!  (Hibakód=&lt;M079&gt;)</Msg>
         </Message>
-        <Message id="13" msgLevel="fatalerror">
+        <Message id="12" msgLevel="fatalerror">
             <CalcId>173</CalcId>
             <Msg>[Biztosíték levezetése] A bejegyzett kereskedő tevékenység típusra vonatkozó adatokat kell csak megadni!  (Hibakód=&lt;M080&gt;)</Msg>
         </Message>
-        <Message id="14" msgLevel="fatalerror">
+        <Message id="13" msgLevel="fatalerror">
             <CalcId>175</CalcId>
             <Msg>[Biztosíték levezetése] Az eseti bejegyzett kereskedő tevékenység típusra vonatkozó adatokat kell csak megadni!  (Hibakód=&lt;M081&gt;)</Msg>
         </Message>
-        <Message id="15" msgLevel="fatalerror">
+        <Message id="14" msgLevel="fatalerror">
             <CalcId>177</CalcId>
             <Msg>[Biztosíték levezetése] Az adóügyi képviselő tevékenység típusra vonatkozó adatokat kell csak megadni!  (Hibakód=&lt;M082&gt;)</Msg>
         </Message>
-        <Message id="16" msgLevel="fatalerror">
+        <Message id="15" msgLevel="fatalerror">
             <CalcId>179</CalcId>
             <Msg>[Biztosíték levezetése] Az egyszerűsített adóraktár tevékenység típusra vonatkozó adatokat kell csak megadni!  (Hibakód=&lt;M083&gt;)</Msg>
         </Message>
-        <Message id="17" msgLevel="fatalerror">
+        <Message id="16" msgLevel="fatalerror">
             <CalcId>191</CalcId>
             <Msg>[Azonosító adatok/Adózó adatai] Az adószám és az adóazonosító jel közül az egyiket ki kell tölteni!  (Hibakód=&lt;M016&gt;)</Msg>
         </Message>
-        <Message id="18" msgLevel="fatalerror">
+        <Message id="17" msgLevel="fatalerror">
             <CalcId>192</CalcId>
             <Msg>[Azonosító adatok/Adózó adatai] Az adószám és az adóazonosító jel nem lehet egyszerre kitöltött!  (Hibakód=&lt;M017&gt;)</Msg>
         </Message>
-        <Message id="19" msgLevel="fatalerror">
+        <Message id="18" msgLevel="fatalerror">
             <CalcId>196</CalcId>
             <Msg>[Felajánlott biztosíték adatai/Pénzügyi biztosíték adatai] Ha a művelet új, akkor a pénzügyi biztosítékot nyújtó bankszámlaszáma vagy a pénzügyi biztosítékot nyújtó külföldi bankszámlaszáma közül az egyik kitöltése kötelező, egyébként opcionális!  (Hibakód=&lt;M034&gt;)</Msg>
         </Message>
-        <Message id="20" msgLevel="fatalerror">
+        <Message id="19" msgLevel="fatalerror">
             <CalcId>232</CalcId>
             <Msg>[Biztosíték levezetése/Adóraktár biztosítékának levezetése] Ha a nyújtandó jövedéki biztosíték összege eléri az 5 mrd forintot, be kell jelölni a "Jövedéki biztosíték a Jöt. 21. § (7) bekezdés szerint" elnevezésű mezőt!  (Hibakód=&lt;M052&gt;)</Msg>
         </Message>
-        <Message id="21" msgLevel="fatalerror">
+        <Message id="20" msgLevel="fatalerror">
             <CalcId>238</CalcId>
             <Msg>[Azonosító adatok/Összegző adatok] Új kérelemnél a nyújtott jövedéki biztosíték összegének meg kell egyezni a  számított "Ténylegesen nyújtott jövedéki biztosíték összege" mező értékével!  (Hibakód=&lt;M018&gt;)</Msg>
         </Message>
-        <Message id="22" msgLevel="fatalerror">
-            <CalcId>248</CalcId>
-            <Msg>[Biztosíték levezetése/Adóraktár biztosítékának levezetése] A nyújtandó jövedéki biztosíték összege elérte az 1 mrd forintot. Ha igénybe kívánja venni a szállításra vonatkozó kedvezményt, akkor be kell jelölni a "Jövedéki biztosíték a Jöt. 21. § (6) bekezdés b) pontja szerint" elnevezésű mezőt!  (Hibakód=&lt;M053&gt;)</Msg>
-        </Message>
-        <Message id="23" msgLevel="fatalerror">
+        <Message id="21" msgLevel="fatalerror">
             <CalcId>250</CalcId>
             <Msg>[Biztosíték levezetése/Adóraktár biztosítékának levezetése] Alkalmazott kedvezmény a Jöt. 21. § (2) bekezdés a)  és b) pont szerint mezőket együtt nem lehet kitölteni!  (Hibakód=&lt;M054&gt;)</Msg>
         </Message>
-        <Message id="24" msgLevel="fatalerror">
+        <Message id="22" msgLevel="fatalerror">
             <CalcId>251</CalcId>
             <Msg>[Biztosíték levezetése/Adóraktár biztosítékának levezetése] Alkalmazott kedvezmény a Jöt. 21. § (2) bekezdés a)  és b) pont szerint mezőket együtt nem lehet kitölteni!  (Hibakód=&lt;M055&gt;)</Msg>
         </Message>
-        <Message id="25" msgLevel="fatalerror">
+        <Message id="23" msgLevel="fatalerror">
             <CalcId>256</CalcId>
             <Msg>[Felajánlott biztosíték adatai/Pénzügyi biztosíték adatai]  Egy pénzügyi biztosíték azonosító csak egyszer szerepelhet!  (Hibakód=&lt;M035&gt;)</Msg>
         </Message>
-        <Message id="26" msgLevel="fatalerror">
+        <Message id="24" msgLevel="fatalerror">
             <CalcId>257</CalcId>
             <Msg>[Felajánlott biztosíték adatai/Pénzügyi biztosíték adatai]  Egy kezességvállalási engedélyszám csak egyszer szerepelhet!  (Hibakód=&lt;M043&gt;)</Msg>
         </Message>
-        <Message id="27" msgLevel="fatalerror">
+        <Message id="25" msgLevel="fatalerror">
             <CalcId>258</CalcId>
             <Msg>[Felajánlott biztosíték adatai/Pénzügyi biztosíték adatai]  Egy módosított pénzügyi biztosíték azonosító csak egyszer szerepelhet!  (Hibakód=&lt;M036&gt;)</Msg>
         </Message>
-        <Message id="28" msgLevel="fatalerror">
+        <Message id="26" msgLevel="fatalerror">
             <CalcId>277</CalcId>
             <Msg>[Azonosító adatok/Hiánypótlás adatai] Ha a  hiánypótlás kódkockátjelölte, akkor a hivatkozott ügyszámot be kell írni!  (Hibakód=&lt;M012&gt;)</Msg>
+        </Message>
+        <Message id="27" msgLevel="warning">
+            <CalcId>270</CalcId>
+            <Msg>[Azonosító adatok/Összegző adatok] A kitöltött kérelem alapján a jövedéki biztosíték összege nulla!  (Hibakód=&lt;M014&gt;)</Msg>
+        </Message>
+        <Message id="28" msgLevel="warning">
+            <CalcId>248</CalcId>
+            <Msg>[Biztosíték levezetése/Adóraktár biztosítékának levezetése] A nyújtandó jövedéki biztosíték összege elérte az 1 mrd forintot. Ha igénybe kívánja venni a szállításra vonatkozó kedvezményt, akkor be kell jelölni a "Jövedéki biztosíték a Jöt. 21. § (6) bekezdés b) pontja szerint" elnevezésű mezőt!  (Hibakód=&lt;M053&gt;)</Msg>
         </Message>
         <Message id="29" msgLevel="error">
             <CalcId>100001</CalcId>
@@ -6834,115 +6835,111 @@
             <CalcId>100003</CalcId>
             <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
         </Message>
-        <Message id="30" msgLevel="warning">
-            <CalcId>180</CalcId>
-            <Msg>(Hibakód=&lt;m006&gt;)</Msg>
-        </Message>
-        <Message id="31" msgLevel="fatalerror">
+        <Message id="30" msgLevel="fatalerror">
             <CalcId>268</CalcId>
             <Msg>[Azonosító adatok/Adózó adatai] A tevékenység típusát kötelező kiválasztani!  (Hibakód=&lt;M007&gt;)</Msg>
         </Message>
-        <Message id="32" msgLevel="fatalerror">
+        <Message id="31" msgLevel="fatalerror">
             <CalcId>144</CalcId>
             <Msg>[Főlap] Hibás az adózó adószáma! (Hibakód=&lt;144/&gt;)</Msg>
         </Message>
-        <Message id="33" msgLevel="fatalerror">
+        <Message id="32" msgLevel="fatalerror">
             <CalcId>145</CalcId>
             <Msg>[Főlap] Hibás az adózó adóazonosító jele!˙ (Hibakód=&lt;145/&gt;)</Msg>
         </Message>
-        <Message id="34" msgLevel="fatalerror">
+        <Message id="33" msgLevel="fatalerror">
             <CalcId>275</CalcId>
             <Msg>[Azonosító adatok/Adózó adatai] Tagállami gazdálkodónak az ország megadása kötelező!  (Hibakód=&lt;M010&gt;)</Msg>
         </Message>
-        <Message id="35" msgLevel="fatalerror">
+        <Message id="34" msgLevel="fatalerror">
             <CalcId>260</CalcId>
             <Msg>[Azonosító adatok/Adózó adatai] A nevet kötelező kitölteni!  (Hibakód=&lt;M004&gt;)</Msg>
         </Message>
-        <Message id="36" msgLevel="fatalerror">
+        <Message id="35" msgLevel="fatalerror">
             <CalcId>261</CalcId>
             <Msg>[Azonosító adatok/Adózó adatai] Az irányítószám kitöltése kötelező!  (Hibakód=&lt;M001&gt;)</Msg>
         </Message>
-        <Message id="37" msgLevel="error">
+        <Message id="36" msgLevel="error">
             <CalcId>231</CalcId>
             <Msg>[Főlap] Az irányítószám legalább 4 számjegyű! (Hibakód=&lt;231/&gt;)</Msg>
         </Message>
-        <Message id="38" msgLevel="fatalerror">
+        <Message id="37" msgLevel="fatalerror">
             <CalcId>262</CalcId>
             <Msg>[Azonosító adatok/Adózó adatai] A helység kitöltése kötelező!  (Hibakód=&lt;M002&gt;)</Msg>
         </Message>
-        <Message id="39" msgLevel="fatalerror">
+        <Message id="38" msgLevel="fatalerror">
             <CalcId>193</CalcId>
             <Msg>[Azonosító adatok/Adózó adatai] A közterület nevét kötelező kitölteni!  (Hibakód=&lt;M003&gt;)</Msg>
         </Message>
-        <Message id="40" msgLevel="fatalerror">
+        <Message id="39" msgLevel="fatalerror">
             <CalcId>263</CalcId>
             <Msg>[Azonosító adatok/Adózó adatai] A közterület jellegét kötelező kitölteni!  (Hibakód=&lt;M005&gt;)</Msg>
         </Message>
-        <Message id="41" msgLevel="fatalerror">
+        <Message id="40" msgLevel="fatalerror">
             <CalcId>264</CalcId>
             <Msg>[Azonosító adatok/Adózó adatai] A házszámot kötelező kitölteni!  (Hibakód=&lt;M006&gt;)</Msg>
         </Message>
-        <Message id="42" msgLevel="fatalerror">
+        <Message id="41" msgLevel="fatalerror">
             <CalcId>269</CalcId>
             <Msg>[Főlap] Mező kitöltése kötelező (Hibakód=&lt;269/&gt;)</Msg>
         </Message>
-        <Message id="43" msgLevel="fatalerror">
+        <Message id="42" msgLevel="fatalerror">
             <CalcId>271</CalcId>
             <Msg>[Azonosító adatok/Adózó adatai] Hibás a bejelentő azonosító!  (Hibakód=&lt;M008&gt;)</Msg>
         </Message>
-        <Message id="44" msgLevel="fatalerror">
+        <Message id="43" msgLevel="fatalerror">
             <CalcId>272</CalcId>
             <Msg>[Főlap] Mező kitöltése kötelező (Hibakód=&lt;272/&gt;)</Msg>
         </Message>
-        <Message id="45" msgLevel="fatalerror">
+        <Message id="44" msgLevel="fatalerror">
             <CalcId>150</CalcId>
             <Msg>[Felajánlott biztosíték adatai/Pénzügyi biztosíték adatai] A művelet kiválasztása kötelező!  (Hibakód=&lt;M021&gt;)</Msg>
         </Message>
-        <Message id="46" msgLevel="fatalerror">
+        <Message id="45" msgLevel="fatalerror">
             <CalcId>252</CalcId>
             <Msg>[Felajánlott biztosíték adatai/Pénzügyi biztosíték adatai] Új kérelem jelleg választásakor a pénzügyi biztosíték adatoknál nem választható módosítás, megszüntetés!   (Hibakód=&lt;M022&gt;)</Msg>
         </Message>
-        <Message id="47" msgLevel="fatalerror">
+        <Message id="46" msgLevel="fatalerror">
             <CalcId>154</CalcId>
             <Msg>[Felajánlott biztosíték adatai/Pénzügyi biztosíték adatai] A pénzügyi biztosíték jellegét kötelező megadni!  (Hibakód=&lt;M027&gt;)</Msg>
         </Message>
-        <Message id="48" msgLevel="fatalerror">
+        <Message id="47" msgLevel="fatalerror">
             <CalcId>155</CalcId>
             <Msg>[Felajánlott biztosíték adatai/Pénzügyi biztosíték adatai] A pénzügyi biztosíték azonosítót kötelező megadni!  (Hibakód=&lt;M028&gt;)</Msg>
         </Message>
-        <Message id="49" msgLevel="fatalerror">
+        <Message id="48" msgLevel="fatalerror">
             <CalcId>195</CalcId>
             <Msg>[Felajánlott biztosíték adatai/Pénzügyi biztosíték adatai] Módosítás jelleg választásakor a módosított pénzügy biztosíték azonosítót kötelező kitölteni!  (Hibakód=&lt;M030&gt;)</Msg>
         </Message>
-        <Message id="50" msgLevel="fatalerror">
+        <Message id="49" msgLevel="fatalerror">
             <CalcId>254</CalcId>
             <Msg>[Felajánlott biztosíték adatai/Pénzügyi biztosíték adatai]  A Módosított pénzügyi biztosíték azonosító mező csak módosításkor tölthető ki!  (Hibakód=&lt;M031&gt;)</Msg>
         </Message>
-        <Message id="51" msgLevel="fatalerror">
+        <Message id="50" msgLevel="fatalerror">
             <CalcId>151</CalcId>
             <Msg>[Felajánlott biztosíték adatai/Pénzügyi biztosíték adatai] Ha a művelet új, akkor kötelező kitölteni a Pénzügyi biztosítékot nyújtó neve mezőt!    (Hibakód=&lt;M023&gt;)</Msg>
         </Message>
-        <Message id="52" msgLevel="fatalerror">
+        <Message id="51" msgLevel="fatalerror">
             <CalcId>156</CalcId>
             <Msg>[Felajánlott biztosíték adatai/Pénzügyi biztosíték adatai] Ha a művelet új, akkor kötelező megadni a pénzügyi biztosíték összegét!    (Hibakód=&lt;M029&gt;)</Msg>
         </Message>
-        <Message id="53" msgLevel="fatalerror">
+        <Message id="52" msgLevel="fatalerror">
             <CalcId>152</CalcId>
             <Msg>[Felajánlott biztosíték adatai/Pénzügyi biztosíték adatai] Ha a művelet új, akkor kötelező kitölteni a pénzügyi biztosíték érvényesség kezdetét!   (Hibakód=&lt;M024&gt;)</Msg>
         </Message>
-        <Message id="54" msgLevel="fatalerror">
+        <Message id="53" msgLevel="fatalerror">
             <CalcId>187</CalcId>
             <Msg>[Felajánlott biztosíték adatai/Pénzügyi biztosíték adatai] Hibás a érvényesség kezdő dátuma!  (Hibakód=&lt;M044&gt;)</Msg>
         </Message>
-        <Message id="55" msgLevel="fatalerror">
+        <Message id="54" msgLevel="fatalerror">
             <CalcId>153</CalcId>
             <Msg>[Felajánlott biztosíték adatai/Pénzügyi biztosíték adatai] Ha a művelet új, akkor kötelező kitölteni a pénzügyi biztosíték érvényesség végét!   (Hibakód=&lt;M025&gt;)</Msg>
         </Message>
-        <Message id="56" msgLevel="fatalerror">
+        <Message id="55" msgLevel="fatalerror">
             <CalcId>188</CalcId>
             <Msg>[Felajánlott biztosíték adatai/Pénzügyi biztosíték adatai] Hibás az érvényesség záró dátuma!  (Hibakód=&lt;M026&gt;)</Msg>
         </Message>
-        <Message id="57" msgLevel="fatalerror">
+        <Message id="56" msgLevel="fatalerror">
             <CalcId>197</CalcId>
             <CalcId>197</CalcId>
             <CalcId>197</CalcId>
@@ -6984,7 +6981,7 @@
             <CalcId>197</CalcId>
             <Msg>[Felajánlott biztosíték adatai/Készfizető kezesség adatai] Kötelező Műveletet választani!  (Hibakód=&lt;M037&gt;)</Msg>
         </Message>
-        <Message id="58" msgLevel="fatalerror">
+        <Message id="57" msgLevel="fatalerror">
             <CalcId>253</CalcId>
             <CalcId>253</CalcId>
             <CalcId>253</CalcId>
@@ -7026,7 +7023,7 @@
             <CalcId>253</CalcId>
             <Msg>[Felajánlott biztosíték adatai/Készfizető kezesség adatai] Új kérelem jellegnél módosítás vagy megszüntetés művelet nem választható!  (Hibakód=&lt;M038&gt;)</Msg>
         </Message>
-        <Message id="59" msgLevel="fatalerror">
+        <Message id="58" msgLevel="fatalerror">
             <CalcId>198</CalcId>
             <CalcId>198</CalcId>
             <CalcId>198</CalcId>
@@ -7068,7 +7065,7 @@
             <CalcId>198</CalcId>
             <Msg>[Felajánlott biztosíték adatai/Készfizető kezesség adatai] Kötelező Műveletet választani!  (Hibakód=&lt;M039&gt;)</Msg>
         </Message>
-        <Message id="60" msgLevel="fatalerror">
+        <Message id="59" msgLevel="fatalerror">
             <CalcId>243</CalcId>
             <CalcId>243</CalcId>
             <CalcId>243</CalcId>
@@ -7110,7 +7107,7 @@
             <CalcId>243</CalcId>
             <Msg>[Felajánlott biztosíték adatai/Készfizető kezesség adatai] A kezességvállalási engedélyszámnak 13 karakter hosszúnak kell lenni (HUxxxxxx0Lxxx)!  (Hibakód=&lt;M040&gt;)</Msg>
         </Message>
-        <Message id="61" msgLevel="fatalerror">
+        <Message id="60" msgLevel="fatalerror">
             <CalcId>255</CalcId>
             <CalcId>255</CalcId>
             <CalcId>255</CalcId>
@@ -7152,7 +7149,7 @@
             <CalcId>255</CalcId>
             <Msg>[Felajánlott biztosíték adatai/Készfizető kezesség adatai] Hibás a kezességvállalási engedélyszám (HUxxxxxx0Lxxx)!  (Hibakód=&lt;M041&gt;)</Msg>
         </Message>
-        <Message id="62" msgLevel="fatalerror">
+        <Message id="61" msgLevel="fatalerror">
             <CalcId>199</CalcId>
             <CalcId>199</CalcId>
             <CalcId>199</CalcId>
@@ -7194,71 +7191,71 @@
             <CalcId>199</CalcId>
             <Msg>[Felajánlott biztosíték adatai/Készfizető kezesség adatai] A kezességvállalási engedélyszámot kötelező megadni!  (Hibakód=&lt;M042&gt;)</Msg>
         </Message>
-        <Message id="63" msgLevel="fatalerror">
+        <Message id="62" msgLevel="fatalerror">
             <CalcId>246</CalcId>
             <Msg>[Biztosíték levezetése/Adóraktár biztosítéknak levezetése] Ha jelölt a "Jövedéki biztosíték a Jöt. 21. § (7) bekezdése szerint" mező, akkor nem tölthető ki a "Jövedéki biztosíték kedvezmény nélküli összege", a "Jövedéki biztosíték a Jöt. 21. § (5) bekezdése szerint" korrekció, a "Jövedéki biztosíték a Jöt. 21. § (6) bekezdés b) pontja szerint" korrekció mező!   (Hibakód=&lt;M050&gt;)</Msg>
         </Message>
-        <Message id="64" msgLevel="fatalerror">
+        <Message id="63" msgLevel="fatalerror">
             <CalcId>200</CalcId>
             <Msg>[Biztosíték levezetése/Adóraktár biztosítékának levezetése] Adóraktári engedélyszám megadásakor adható meg az adóraktár jövedéki biztosítéka!  (Hibakód=&lt;M051&gt;)</Msg>
         </Message>
-        <Message id="65" msgLevel="fatalerror">
+        <Message id="64" msgLevel="fatalerror">
             <CalcId>208</CalcId>
             <Msg>[Biztosíték levezetése/Jövedéki engedélyes biztosítékának levezetése] A jövedéki engedélyes biztosíték levezetésénél a Jöt. 28. §-tevékenységre vonatkozó rész, akkor tölthető ki, ha a választott tevékenység típus jövedéki engedélyes!  (Hibakód=&lt;M064&gt;)</Msg>
         </Message>
-        <Message id="66" msgLevel="fatalerror">
+        <Message id="65" msgLevel="fatalerror">
             <CalcId>205</CalcId>
             <Msg>[Biztosíték levezetése/Jövedéki engedélyes biztosítékának levezetése] A jövedéki engedélyes biztosíték levezetésénél az energiatermék rész, akkor tölthető ki, ha a választott tevékenység típus jövedéki engedélyes!  (Hibakód=&lt;M061&gt;)</Msg>
         </Message>
-        <Message id="67" msgLevel="fatalerror">
+        <Message id="66" msgLevel="fatalerror">
             <CalcId>206</CalcId>
             <Msg>[Biztosíték levezetése/Jövedéki engedélyes biztosítékának levezetése] A jövedéki engedélyes biztosíték levezetésénél a dohánygyártmány rész, akkor tölthető ki, ha a választott tevékenység típus jövedéki engedélyes!  (Hibakód=&lt;M062&gt;)</Msg>
         </Message>
-        <Message id="68" msgLevel="fatalerror">
+        <Message id="67" msgLevel="fatalerror">
             <CalcId>207</CalcId>
             <Msg>[Biztosíték levezetése/Jövedéki engedélyes biztosítékának levezetése] A jövedéki engedélyes biztosíték levezetésénél az egyéb jövedéki termék rész, akkor tölthető ki, ha a választott tevékenység típus jövedéki engedélyes!  (Hibakód=&lt;M063&gt;)</Msg>
         </Message>
-        <Message id="69" msgLevel="fatalerror">
+        <Message id="68" msgLevel="fatalerror">
             <CalcId>209</CalcId>
             <Msg>[Biztosíték levezetése/Jövedéki engedélyes biztosítékának levezetése] A jövedéki engedélyes biztosíték levezetésénél a közösségi kereskedő rész, akkor tölthető ki, ha a választott tevékenység típus jövedéki engedélyes!  (Hibakód=&lt;M065&gt;)</Msg>
         </Message>
-        <Message id="70" msgLevel="fatalerror">
+        <Message id="69" msgLevel="fatalerror">
             <CalcId>215</CalcId>
             <Msg>[Biztosíték levezetése/Felhasználói engedélyes biztosítékának levezetése] A beírt összeg maximum 60 000 000 Ft lehet!  (Hibakód=&lt;M066&gt;)</Msg>
         </Message>
-        <Message id="71" msgLevel="fatalerror">
+        <Message id="70" msgLevel="fatalerror">
             <CalcId>216</CalcId>
             <Msg>[Biztosíték levezetése/Felhasználói engedélyes biztosítékának levezetése] A felhasználói engedélyes biztosítékának levezetésénél a jövedéki biztosíték összege akkor tölthető ki, ha a választott tevékenység típus felhasználói engedélyes!  (Hibakód=&lt;M067&gt;)</Msg>
         </Message>
-        <Message id="72" msgLevel="fatalerror">
+        <Message id="71" msgLevel="fatalerror">
             <CalcId>241</CalcId>
             <Msg>[Biztosíték levezetése/Felhasználói engedélyes biztosítékának levezetése] A felhasználói engedélyes biztosítékának levezetésénél a jövedéki biztosíték összege akkor tölthető ki, ha a választott tevékenység típus felhasználói engedélyes!  (Hibakód=&lt;M075&gt;)</Msg>
         </Message>
-        <Message id="73" msgLevel="fatalerror">
+        <Message id="72" msgLevel="fatalerror">
             <CalcId>223</CalcId>
             <Msg>[Biztosíték levezetése/Egyéb tevékenység biztosítékának levezetése] Kizárólag bérfőzési tevékenységet végző adóraktár biztosítékánál a beírható összeg 200 000 Ft.  (Hibakód=&lt;M074&gt;)</Msg>
         </Message>
-        <Message id="74" msgLevel="fatalerror">
+        <Message id="73" msgLevel="fatalerror">
             <CalcId>217</CalcId>
             <Msg>[Biztosíték levezetése/Egyéb tevékenység biztosítékának levezetése] Ha a választott tevékenység típusa bejegyzett feladó, akkor a ténylegesen nyújtott jövedéki biztosíték összegét kötelező kitölteni!  (Hibakód=&lt;M068&gt;)</Msg>
         </Message>
-        <Message id="75" msgLevel="fatalerror">
+        <Message id="74" msgLevel="fatalerror">
             <CalcId>218</CalcId>
             <Msg>[Biztosíték levezetése/Egyéb tevékenység biztosítékának levezetése] Ha a választott tevékenység típusa bejegyzett kereskedő, akkor a ténylegesen nyújtott jövedéki biztosíték összegét kötelező kitölteni!  (Hibakód=&lt;M069&gt;)</Msg>
         </Message>
-        <Message id="76" msgLevel="fatalerror">
+        <Message id="75" msgLevel="fatalerror">
             <CalcId>219</CalcId>
             <Msg>[Biztosíték levezetése/Egyéb tevékenység biztosítékának levezetése] Ha a választott tevékenység típusa eseti bejegyzett kereskedő, akkor a ténylegesen nyújtott jövedéki biztosíték összegét kötelező kitölteni!  (Hibakód=&lt;M070&gt;)</Msg>
         </Message>
-        <Message id="77" msgLevel="fatalerror">
+        <Message id="76" msgLevel="fatalerror">
             <CalcId>220</CalcId>
             <Msg>[Biztosíték levezetése/Egyéb tevékenység biztosítékának levezetése] Ha a választott tevékenység típusa csomagküldő kereskedő adóügyi képviselője, akkor a ténylegesen nyújtott jövedéki biztosíték összegét kötelező kitölteni!  (Hibakód=&lt;M071&gt;)</Msg>
         </Message>
-        <Message id="78" msgLevel="fatalerror">
+        <Message id="77" msgLevel="fatalerror">
             <CalcId>221</CalcId>
             <Msg>[Biztosíték levezetése/Egyéb tevékenység biztosítékának levezetése] Ha a választott tevékenység típusaegyszerűsített adóraktári engedélyes, akkor a ténylegesen nyújtott jövedéki biztosíték összegét kötelező kitölteni!  (Hibakód=&lt;M072&gt;)</Msg>
         </Message>
-        <Message id="79" msgLevel="fatalerror">
+        <Message id="78" msgLevel="fatalerror">
             <CalcId>222</CalcId>
             <Msg>[Biztosíték levezetése/Egyéb tevékenység biztosítékának levezetése] Egyszerűsített adóraktárnál beírható összeg 250 000 Ft.  (Hibakód=&lt;M073&gt;)</Msg>
         </Message>
